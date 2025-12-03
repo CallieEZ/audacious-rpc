@@ -1,7 +1,5 @@
 # Audacious RPC
 
-Discord Rich Presence support plugin for audacious.
-
 Other projects have been made to do this but none had a config menu to customize applicationID or music info so I figured I'll poke at this.
 
 # BUILD #
